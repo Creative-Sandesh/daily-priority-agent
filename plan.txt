@@ -1,0 +1,41 @@
+Daily Priority Plan (Generated on 2026-03-04)
+========================================
+
+Top 3 Priorities:
+----------------
+1. Send proposal to client [Score: 19.0]
+   - Reasons: Overdue,High Impact
+   - Finalize and email proposal
+2. Prepare meeting agenda [Score: 19.0]
+   - Reasons: Overdue,High Impact
+   - Outline topics and decisions
+3. Fix login bug [Score: 19.0]
+   - Reasons: Overdue,High Impact
+   - Reproduce and patch issue
+
+Next 5:
+------
+1. Pay electricity bill [Score: 17.0]
+   - Reasons: Overdue,Medium Imapct,Quick Win
+   - Online payment
+2. Book dentist appointment [Score: 5.0]
+   - Reasons: No deadlines,Quick Win
+   - Call dentist office
+3. Clean downloads folder [Score: 5.0]
+   - Reasons: No deadlines,Quick Win
+   - Organize files
+
+Blocked (need unblock):
+----------------------
+1. Wait for design assets [Score: 15.0]
+   - Reasons: Overdue,High Impact,Quick Win,Blocked (needs unblock step)
+   - Need final banner files
+
+Defer (low urgency/impact):
+--------------------------
+1. Book dentist appointment [Score: 5.0]
+   - Reasons: No deadlines,Quick Win
+   - Call dentist office
+2. Clean downloads folder [Score: 5.0]
+   - Reasons: No deadlines,Quick Win
+   - Organize files
